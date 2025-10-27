@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>LOLIFA - Sản phẩm</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: white;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: red;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        nav {
+            background: white;
+            text-align: center;
+            padding: 10px 0;
+            border-bottom: 2px solid red;
+        }
+
+        nav a {
+            color: red;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .search-box {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .search-box input[type="text"] {
+            padding: 8px;
+            width: 300px;
+            border: 2px solid red;
+            border-radius: 4px;
+        }
+
+        .search-box input[type="submit"] {
+            padding: 8px 15px;
+            background: red;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .product-card {
+            width: 200px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            text-align: center;
+            padding: 10px;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            box-shadow: 0 0 10px red;
+            transform: scale(1.05);
+        }
+
+        .product-card img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .product-card h3 {
+            color: red;
+            font-size: 18px;
+            margin: 10px 0 5px;
+        }
+
+        .product-card p {
+            color: #555;
+            margin: 0 0 5px;
+        }
+
+        .price {
+            color: red;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .pagination {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .pagination a {
+            text-decoration: none;
+            color: red;
+            padding: 8px 12px;
+            border: 1px solid red;
+            margin: 0 5px;
+            border-radius: 4px;
+        }
+
+        .pagination a:hover {
+            background: red;
+            color: white;
+        }
+
+        footer {
+            background: red;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 20px;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>LOLIFA - SHOP THỜI TRANG NỮ</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="san-pham1.html">Sản phẩm</a>
+        <a href="tin-tuc.html">Tin tức</a>
+        <a href="khuyen-mai.html">Khuyến mãi</a>
+    </nav>
+
+    <div class="search-box">
+        <input type="text" placeholder="Tìm kiếm sản phẩm...">
+        <input type="submit" value="Tìm">
+    </div>
+
+    <section class="products">
+        <div class="product-card">
+            <a href="chitietvaydai.html">
+                <img src="vaydai.jpg" alt="Váy dài sang trọng">
+            </a>
+            <h3><a href="chitietvaydai.html">Váy dài sang trọng</a></h3>
+            <p>Phong cách quý phái</p>
+            <div class="price">350.000đ</div>
+        </div>
+
+
+        <div class="product-card">
+            <a href="chitietaosomi.html">
+                <img src="aosomi.jpg" alt="Áo sơ mi trắng">
+            </a>
+            <h3><a href="chitietaosomi.html">Áo sơ mi trắng</a></h3>
+            <p>Thanh lịch</p>
+            <div class="price">280.000đ</div>
+        </div>
+
+        <div class="product-card">
+            <a href="chitietchanvaycaro.html">
+                <img src="chanvaycaro.jpg" alt="Chân váy caro">
+            </a>
+            <h3><a href="chitietchanvaycaro.html">Chân váy caro</a></h3>
+            <p>Nữ tính</p>
+            <div class="price">320.000đ</div>
+        </div>
+
+        <div class="product-card">
+            <a href="chi-tiet-damhong.html">
+                <img src="damhong.jpg" alt="Đầm hồng pastel">
+            </a>
+            <h3><a href="chitietdamhong.html">Đầm hồng pastel</a></h3>
+            <p>Ngọt ngào</p>
+            <div class="price">300.000đ</div>
+        </div>
+
+
+        <div class="product-card">
+            <a href="chi-tiet-jeans.html">
+                <img src="quanjeannu.jpg" alt="Quần jeans nữ">
+            </a>
+            <h3><a href="chitietquanjean.html">Quần jeans nữ</a></h3>
+            <p>Cá tính</p>
+            <div class="price">400.000đ</div>
+        </div>
+
+
+        <div class="product-card">
+            <a href="chi-tiet-aothun.html">
+                <img src="aothunnu.jpg" alt="Áo thun nữ">
+            </a>
+            <h3><a href="chitietaothun.html">Áo thun nữ</a></h3>
+            <p>Thoải mái</p>
+            <div class="price">250.000đ</div>
+        </div>
+
+
+        <div class="product-card">
+            <a href="chi-tiet-short.html">
+                <img src="quanshort.jpg" alt="Quần short nữ">
+            </a>
+            <h3><a href="chitietquanshort.html">Quần short nữ</a></h3>
+            <p>Năng động</p>
+            <div class="price">270.000đ</div>
+        </div>
+
+        <div class="product-card">
+            <a href="chi-tiet-dam-hoa.html">
+                <img src="damhoa.jpg" alt="Đầm hoa nữ">
+            </a>
+            <h3><a href="chitietdamhoa.html">Đầm hoa nữ</a></h3>
+            <p>Nữ tính, dịu dàng</p>
+            <div class="price">350.000đ</div>
+        </div>
+
+    </section>
+
+    <div class="pagination">
+        <a href="san-pham1.html">1</a>
+        <a href="san-pham2.html">2</a>
+        <a href="san-pham3.html">3</a>
+    </div>
+
+    <footer>
+        <p>Địa chỉ: số 2 phố Xốm thành phố Hà Nội</p>
+        <p>SĐT: <a href="tel:0328651021">0328651021</a> |
+            Email: <a href="mailto:long02112007@gmail.com">long02112007@gmail.com</a></p>
+        <p>Facebook: <a href="https://www.facebook.com/uclong.878302" target="_blank">Theo dõi chúng tôi</a></p>
+    </footer>
+
+</body>
+
+</html>
